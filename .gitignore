@@ -1,0 +1,32 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Executables
+*.exe
+manga_bot
+
+# Database files (если не хотите хранить в репозитории)
+data/manga_bot.db
+*.db
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+manga_bot.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Configuration with sensitive data
+config/bot_config.ini  # Если содержит токены
